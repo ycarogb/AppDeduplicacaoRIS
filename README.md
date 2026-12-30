@@ -35,6 +35,7 @@ O software sugere, a pessoa decide e tudo fica registrado.
 - [Limitações e uso científico](#limitações-e-uso-científico)
 - [Como executar](#como-executar)
 - [Estrutura do projeto](#estrutura-do-projeto)
+- [Scripts de padronização de metadados](#scripts-de-padronização-de-metadados)
 
 ---
 
@@ -431,6 +432,12 @@ AppDeduplicacaoRIS/
 │   └── exemplo.ris                Dados fictícios para teste
 └── DeduplicacaoCSharp.Tests/      Verificações das regras de negócio
 ```
+
+## Scripts de padronização de metadados
+
+A pasta [scripts/metadados-ris](scripts/metadados-ris/) reúne três scripts em Python usados na revisão sobre segurança e mobilidade das mulheres em bicicletas compartilhadas. Eles complementam os metadados das referências selecionadas, padronizam os campos dos periódicos, tratam campos repetidos e corrigem a autoria de trabalhos identificados por DOI.
+
+Os scripts funcionam de forma independente da aplicação em C#. O [guia de execução](scripts/metadados-ris/README.md) descreve a ordem de processamento, os critérios específicos da revisão, as consultas ao OpenAlex e um teste local com dados de exemplo.
 
 ---
 
